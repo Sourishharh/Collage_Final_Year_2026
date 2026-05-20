@@ -36,7 +36,7 @@ cp .env.example .env
 
 Edit `.env`:
 ```
-MONGODB_URI=mongodb+srv://YOUR_USER:YOUR_PASS@cluster.mongodb.net/?retryWrites=true&w=majority
+MONGODB_URI=mongodb atlas url
 SESSION_SECRET=any-random-long-string-here-make-it-long
 ADMIN_EMAIL=the-email-you-will-use-to-log-in-as-admin@gmail.com
 EMAIL_USER=your-gmail@gmail.com
